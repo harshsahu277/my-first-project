@@ -1,9 +1,14 @@
 name: My First Workflow
+
 on:
   workflow_dispatch:
+
 jobs:
   hello:
     runs-on: ubuntu-latest
     steps:
       - name: Welcome
         run: echo "Hello! I am learning DevOps."
+
+      - name: Show my learning goal
+        run: echo "My goal is to become a DevOps Engineer."
